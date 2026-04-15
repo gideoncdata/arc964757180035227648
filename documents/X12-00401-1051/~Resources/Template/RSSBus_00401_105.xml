@@ -1,0 +1,755 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Interchange Delimiters="Delimiters1" xmlns="http://www.rssbus.com"> xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  <Meta>
+    <ISA01>xx</ISA01>
+    <ISA02>xxxxxxxxxx</ISA02>
+    <ISA03>xx</ISA03>
+    <ISA04>xxxxxxxxxx</ISA04>
+    <ISA05>xx</ISA05>
+    <ISA06>xxxxxxxxxxxxxxx</ISA06>
+    <ISA07>xx</ISA07>
+    <ISA08>xxxxxxxxxxxxxxx</ISA08>
+    <ISA09>xxxxxx</ISA09>
+    <ISA10>xxxx</ISA10>
+    <ISA11>x</ISA11>
+    <ISA12>00401</ISA12>
+    <ISA13>xxxxxxxxx</ISA13>
+    <ISA14>x</ISA14>
+    <ISA15>x</ISA15>
+    <ISA16>x</ISA16>
+  </Meta>
+  <FunctionalGroup>
+    <Meta>
+      <GS01>xx</GS01>
+      <GS02>xxXXXXXXXXXXXXX</GS02>
+      <GS03>xxXXXXXXXXXXXXX</GS03>
+      <GS04>xxxxxxxx</GS04>
+      <GS05>xxxxXXXX</GS05>
+      <GS06>xXXXXXXXX</GS06>
+      <GS07>xX</GS07>
+      <GS08>004010</GS08>
+    </Meta>
+    <TransactionSet>
+      <TX-00401-105 type="TransactionSet">
+        <Meta>
+          <ST01>105</ST01>
+          <ST02>0001</ST02>
+          <ST03>xXXXXXXXX</ST03>
+        </Meta>
+        <BGN type="Segment">
+          <BGN01/>
+          <BGN02>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</BGN02>
+          <BGN03>xxxxxxxx</BGN03>
+          <BGN04>xxxxXXXX</BGN04>
+          <BGN05/>
+          <BGN06>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</BGN06>
+          <BGN07/>
+          <BGN08/>
+          <BGN09/>
+        </BGN>
+        <PWK type="Segment">
+          <PWK01/>
+          <PWK02/>
+          <PWK03>xX</PWK03>
+          <PWK04/>
+          <PWK05/>
+          <PWK06>xxXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</PWK06>
+          <PWK07>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</PWK07>
+          <PWK08 type="Composite">
+            <PWK0801/>
+            <PWK0802/>
+            <PWK0803/>
+            <PWK0804/>
+            <PWK0805/>
+          </PWK08>
+          <PWK09/>
+        </PWK>
+        <CUR type="Segment">
+          <CUR01/>
+          <CUR02>xxx</CUR02>
+          <CUR03>xxxxXXXXXX</CUR03>
+          <CUR04/>
+          <CUR05>xxx</CUR05>
+          <CUR06/>
+          <CUR07/>
+          <CUR08>xxxxxxxx</CUR08>
+          <CUR09>xxxxXXXX</CUR09>
+          <CUR10/>
+          <CUR11>xxxxxxxx</CUR11>
+          <CUR12>xxxxXXXX</CUR12>
+          <CUR13/>
+          <CUR14>xxxxxxxx</CUR14>
+          <CUR15>xxxxXXXX</CUR15>
+          <CUR16/>
+          <CUR17>xxxxxxxx</CUR17>
+          <CUR18>xxxxXXXX</CUR18>
+          <CUR19/>
+          <CUR20>xxxxxxxx</CUR20>
+          <CUR21>xxxxXXXX</CUR21>
+        </CUR>
+        <LUI type="Segment">
+          <LUI01/>
+          <LUI02>xxXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</LUI02>
+          <LUI03>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</LUI03>
+          <LUI04/>
+          <LUI05/>
+        </LUI>
+        <AMTLoop1 type="Loop">
+          <AMT type="Segment">
+            <AMT01/>
+            <AMT02>xXXXXXXXXXXXXXXXXX</AMT02>
+            <AMT03/>
+          </AMT>
+          <PDL type="Segment">
+            <PDL01/>
+            <PDL02/>
+            <PDL03>xXXXXXXXXXXXXXXXXX</PDL03>
+            <PDL04>xXXXXXXXXX</PDL04>
+            <PDL05/>
+            <PDL06/>
+            <PDL07/>
+            <PDL08>xxxXXXXXXXXX</PDL08>
+            <PDL09/>
+            <PDL10>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</PDL10>
+            <PDL11/>
+            <PDL12>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</PDL12>
+          </PDL>
+          <REF type="Segment">
+            <REF01/>
+            <REF02>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</REF02>
+            <REF03>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</REF03>
+            <REF04 type="Composite">
+              <REF0401/>
+              <REF0402>XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</REF0402>
+              <REF0403/>
+              <REF0404>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</REF0404>
+              <REF0405/>
+              <REF0406>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</REF0406>
+            </REF04>
+          </REF>
+          <DTM type="Segment">
+            <DTM01/>
+            <DTM02>xxxxxxxx</DTM02>
+            <DTM03>xxxxXXXX</DTM03>
+            <DTM04/>
+            <DTM05/>
+            <DTM06>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</DTM06>
+          </DTM>
+          <CUR type="Segment">
+            <CUR01/>
+            <CUR02>xxx</CUR02>
+            <CUR03>xxxxXXXXXX</CUR03>
+            <CUR04/>
+            <CUR05>xxx</CUR05>
+            <CUR06/>
+            <CUR07/>
+            <CUR08>xxxxxxxx</CUR08>
+            <CUR09>xxxxXXXX</CUR09>
+            <CUR10/>
+            <CUR11>xxxxxxxx</CUR11>
+            <CUR12>xxxxXXXX</CUR12>
+            <CUR13/>
+            <CUR14>xxxxxxxx</CUR14>
+            <CUR15>xxxxXXXX</CUR15>
+            <CUR16/>
+            <CUR17>xxxxxxxx</CUR17>
+            <CUR18>xxxxXXXX</CUR18>
+            <CUR19/>
+            <CUR20>xxxxxxxx</CUR20>
+            <CUR21>xxxxXXXX</CUR21>
+          </CUR>
+        </AMTLoop1>
+        <NM1Loop1 type="Loop">
+          <NM1 type="Segment">
+            <NM101/>
+            <NM102/>
+            <NM103>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</NM103>
+            <NM104>xXXXXXXXXXXXXXXXXXXXXXXXX</NM104>
+            <NM105>xXXXXXXXXXXXXXXXXXXXXXXXX</NM105>
+            <NM106>xXXXXXXXXX</NM106>
+            <NM107>xXXXXXXXXX</NM107>
+            <NM108/>
+            <NM109>xxXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</NM109>
+            <NM110/>
+            <NM111/>
+          </NM1>
+          <N2 type="Segment">
+            <N201>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</N201>
+            <N202>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</N202>
+          </N2>
+          <N3 type="Segment">
+            <N301>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</N301>
+            <N302>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</N302>
+          </N3>
+          <N4 type="Segment">
+            <N401>xxXXXXXXXXXXXXXXXXXXXXXXXXXXXX</N401>
+            <N402>xx</N402>
+            <N403>xxxXXXXXXXXXXXX</N403>
+            <N404>xxX</N404>
+            <N405/>
+            <N406>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</N406>
+          </N4>
+          <REF type="Segment">
+            <REF01/>
+            <REF02>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</REF02>
+            <REF03>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</REF03>
+            <REF04 type="Composite">
+              <REF0401/>
+              <REF0402>XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</REF0402>
+              <REF0403/>
+              <REF0404>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</REF0404>
+              <REF0405/>
+              <REF0406>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</REF0406>
+            </REF04>
+          </REF>
+          <PER type="Segment">
+            <PER01/>
+            <PER02>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</PER02>
+            <PER03/>
+            <PER04>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</PER04>
+            <PER05/>
+            <PER06>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</PER06>
+            <PER07/>
+            <PER08>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</PER08>
+            <PER09>xXXXXXXXXXXXXXXXXXXX</PER09>
+          </PER>
+          <DTM type="Segment">
+            <DTM01/>
+            <DTM02>xxxxxxxx</DTM02>
+            <DTM03>xxxxXXXX</DTM03>
+            <DTM04/>
+            <DTM05/>
+            <DTM06>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</DTM06>
+          </DTM>
+        </NM1Loop1>
+        <LMLoop1 type="Loop">
+          <LM type="Segment">
+            <LM01/>
+            <LM02>xXXXXXXXXXXXXXX</LM02>
+          </LM>
+          <LQ type="Segment">
+            <LQ01/>
+            <LQ02>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</LQ02>
+          </LQ>
+        </LMLoop1>
+        <HLLoop1 type="Loop">
+          <HL type="Segment">
+            <HL01>xXXXXXXXXXXX</HL01>
+            <HL02>xXXXXXXXXXXX</HL02>
+            <HL03/>
+            <HL04/>
+          </HL>
+          <DTM type="Segment">
+            <DTM01/>
+            <DTM02>xxxxxxxx</DTM02>
+            <DTM03>xxxxXXXX</DTM03>
+            <DTM04/>
+            <DTM05/>
+            <DTM06>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</DTM06>
+          </DTM>
+          <LMLoop2 type="Loop">
+            <LM type="Segment">
+              <LM01/>
+              <LM02>xXXXXXXXXXXXXXX</LM02>
+            </LM>
+            <LQ type="Segment">
+              <LQ01/>
+              <LQ02>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</LQ02>
+            </LQ>
+          </LMLoop2>
+          <NM1Loop2 type="Loop">
+            <NM1 type="Segment">
+              <NM101/>
+              <NM102/>
+              <NM103>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</NM103>
+              <NM104>xXXXXXXXXXXXXXXXXXXXXXXXX</NM104>
+              <NM105>xXXXXXXXXXXXXXXXXXXXXXXXX</NM105>
+              <NM106>xXXXXXXXXX</NM106>
+              <NM107>xXXXXXXXXX</NM107>
+              <NM108/>
+              <NM109>xxXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</NM109>
+              <NM110/>
+              <NM111/>
+            </NM1>
+            <NX1 type="Segment">
+              <NX101/>
+              <NX102/>
+              <NX103/>
+              <NX104/>
+              <NX105/>
+            </NX1>
+            <N2 type="Segment">
+              <N201>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</N201>
+              <N202>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</N202>
+            </N2>
+            <N3 type="Segment">
+              <N301>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</N301>
+              <N302>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</N302>
+            </N3>
+            <N4 type="Segment">
+              <N401>xxXXXXXXXXXXXXXXXXXXXXXXXXXXXX</N401>
+              <N402>xx</N402>
+              <N403>xxxXXXXXXXXXXXX</N403>
+              <N404>xxX</N404>
+              <N405/>
+              <N406>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</N406>
+            </N4>
+            <PER type="Segment">
+              <PER01/>
+              <PER02>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</PER02>
+              <PER03/>
+              <PER04>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</PER04>
+              <PER05/>
+              <PER06>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</PER06>
+              <PER07/>
+              <PER08>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</PER08>
+              <PER09>xXXXXXXXXXXXXXXXXXXX</PER09>
+            </PER>
+            <DTM type="Segment">
+              <DTM01/>
+              <DTM02>xxxxxxxx</DTM02>
+              <DTM03>xxxxXXXX</DTM03>
+              <DTM04/>
+              <DTM05/>
+              <DTM06>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</DTM06>
+            </DTM>
+            <QTY type="Segment">
+              <QTY01/>
+              <QTY02>xXXXXXXXXXXXXXX</QTY02>
+              <QTY03 type="Composite">
+                <QTY0301/>
+                <QTY0302>xXXXXXXXXXXXXXX</QTY0302>
+                <QTY0303>xXXXXXXXXX</QTY0303>
+                <QTY0304/>
+                <QTY0305>xXXXXXXXXXXXXXX</QTY0305>
+                <QTY0306>xXXXXXXXXX</QTY0306>
+                <QTY0307/>
+                <QTY0308>xXXXXXXXXXXXXXX</QTY0308>
+                <QTY0309>xXXXXXXXXX</QTY0309>
+                <QTY0310/>
+                <QTY0311>xXXXXXXXXXXXXXX</QTY0311>
+                <QTY0312>xXXXXXXXXX</QTY0312>
+                <QTY0313/>
+                <QTY0314>xXXXXXXXXXXXXXX</QTY0314>
+                <QTY0315>xXXXXXXXXX</QTY0315>
+              </QTY03>
+              <QTY04>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</QTY04>
+            </QTY>
+            <PCT type="Segment">
+              <PCT01/>
+              <PCT02>xXXXXXXXXX</PCT02>
+            </PCT>
+            <LUI type="Segment">
+              <LUI01/>
+              <LUI02>xxXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</LUI02>
+              <LUI03>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</LUI03>
+              <LUI04/>
+              <LUI05/>
+            </LUI>
+            <TPB type="Segment">
+              <TPB01/>
+              <TPB02>xXXXXXXXXXXXXXXXX....(263)</TPB02>
+              <TPB03/>
+              <TPB04>xXXXXXXXXXXXXXX</TPB04>
+            </TPB>
+            <PWK type="Segment">
+              <PWK01/>
+              <PWK02/>
+              <PWK03>xX</PWK03>
+              <PWK04/>
+              <PWK05/>
+              <PWK06>xxXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</PWK06>
+              <PWK07>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</PWK07>
+              <PWK08 type="Composite">
+                <PWK0801/>
+                <PWK0802/>
+                <PWK0803/>
+                <PWK0804/>
+                <PWK0805/>
+              </PWK08>
+              <PWK09/>
+            </PWK>
+            <AMTLoop2 type="Loop">
+              <AMT type="Segment">
+                <AMT01/>
+                <AMT02>xXXXXXXXXXXXXXXXXX</AMT02>
+                <AMT03/>
+              </AMT>
+              <DTM type="Segment">
+                <DTM01/>
+                <DTM02>xxxxxxxx</DTM02>
+                <DTM03>xxxxXXXX</DTM03>
+                <DTM04/>
+                <DTM05/>
+                <DTM06>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</DTM06>
+              </DTM>
+              <CUR type="Segment">
+                <CUR01/>
+                <CUR02>xxx</CUR02>
+                <CUR03>xxxxXXXXXX</CUR03>
+                <CUR04/>
+                <CUR05>xxx</CUR05>
+                <CUR06/>
+                <CUR07/>
+                <CUR08>xxxxxxxx</CUR08>
+                <CUR09>xxxxXXXX</CUR09>
+                <CUR10/>
+                <CUR11>xxxxxxxx</CUR11>
+                <CUR12>xxxxXXXX</CUR12>
+                <CUR13/>
+                <CUR14>xxxxxxxx</CUR14>
+                <CUR15>xxxxXXXX</CUR15>
+                <CUR16/>
+                <CUR17>xxxxxxxx</CUR17>
+                <CUR18>xxxxXXXX</CUR18>
+                <CUR19/>
+                <CUR20>xxxxxxxx</CUR20>
+                <CUR21>xxxxXXXX</CUR21>
+              </CUR>
+            </AMTLoop2>
+            <NX2Loop1 type="Loop">
+              <NX2 type="Segment">
+                <NX201/>
+                <NX202>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</NX202>
+                <NX203>xxxxx</NX203>
+              </NX2>
+              <DTM type="Segment">
+                <DTM01/>
+                <DTM02>xxxxxxxx</DTM02>
+                <DTM03>xxxxXXXX</DTM03>
+                <DTM04/>
+                <DTM05/>
+                <DTM06>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</DTM06>
+              </DTM>
+              <AMT type="Segment">
+                <AMT01/>
+                <AMT02>xXXXXXXXXXXXXXXXXX</AMT02>
+                <AMT03/>
+              </AMT>
+              <CUR type="Segment">
+                <CUR01/>
+                <CUR02>xxx</CUR02>
+                <CUR03>xxxxXXXXXX</CUR03>
+                <CUR04/>
+                <CUR05>xxx</CUR05>
+                <CUR06/>
+                <CUR07/>
+                <CUR08>xxxxxxxx</CUR08>
+                <CUR09>xxxxXXXX</CUR09>
+                <CUR10/>
+                <CUR11>xxxxxxxx</CUR11>
+                <CUR12>xxxxXXXX</CUR12>
+                <CUR13/>
+                <CUR14>xxxxxxxx</CUR14>
+                <CUR15>xxxxXXXX</CUR15>
+                <CUR16/>
+                <CUR17>xxxxxxxx</CUR17>
+                <CUR18>xxxxXXXX</CUR18>
+                <CUR19/>
+                <CUR20>xxxxxxxx</CUR20>
+                <CUR21>xxxxXXXX</CUR21>
+              </CUR>
+            </NX2Loop1>
+            <REFLoop1 type="Loop">
+              <REF type="Segment">
+                <REF01/>
+                <REF02>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</REF02>
+                <REF03>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</REF03>
+                <REF04 type="Composite">
+                  <REF0401/>
+                  <REF0402>XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</REF0402>
+                  <REF0403/>
+                  <REF0404>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</REF0404>
+                  <REF0405/>
+                  <REF0406>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</REF0406>
+                </REF04>
+              </REF>
+              <DTM type="Segment">
+                <DTM01/>
+                <DTM02>xxxxxxxx</DTM02>
+                <DTM03>xxxxXXXX</DTM03>
+                <DTM04/>
+                <DTM05/>
+                <DTM06>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</DTM06>
+              </DTM>
+            </REFLoop1>
+            <LXLoop1 type="Loop">
+              <LX type="Segment">
+                <LX01>xXXXXX</LX01>
+              </LX>
+              <MTX type="Segment">
+                <MTX01/>
+                <MTX02>xXXXXXXXXXXXXXXXX....(4095)</MTX02>
+                <MTX03>xXXXXXXXXXXXXXXXX....(4095)</MTX03>
+                <MTX04/>
+              </MTX>
+              <DTM type="Segment">
+                <DTM01/>
+                <DTM02>xxxxxxxx</DTM02>
+                <DTM03>xxxxXXXX</DTM03>
+                <DTM04/>
+                <DTM05/>
+                <DTM06>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</DTM06>
+              </DTM>
+              <NX2 type="Segment">
+                <NX201/>
+                <NX202>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</NX202>
+                <NX203>xxxxx</NX203>
+              </NX2>
+              <REF type="Segment">
+                <REF01/>
+                <REF02>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</REF02>
+                <REF03>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</REF03>
+                <REF04 type="Composite">
+                  <REF0401/>
+                  <REF0402>XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</REF0402>
+                  <REF0403/>
+                  <REF0404>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</REF0404>
+                  <REF0405/>
+                  <REF0406>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</REF0406>
+                </REF04>
+              </REF>
+            </LXLoop1>
+            <LMLoop3 type="Loop">
+              <LM type="Segment">
+                <LM01/>
+                <LM02>xXXXXXXXXXXXXXX</LM02>
+              </LM>
+              <LQLoop1 type="Loop">
+                <LQ type="Segment">
+                  <LQ01/>
+                  <LQ02>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</LQ02>
+                </LQ>
+                <LIN type="Segment">
+                  <LIN01>xXXXXXXXXXXXXXXXXXXX</LIN01>
+                  <LIN02/>
+                  <LIN03>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</LIN03>
+                  <LIN04/>
+                  <LIN05>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</LIN05>
+                  <LIN06/>
+                  <LIN07>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</LIN07>
+                  <LIN08/>
+                  <LIN09>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</LIN09>
+                  <LIN10/>
+                  <LIN11>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</LIN11>
+                  <LIN12/>
+                  <LIN13>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</LIN13>
+                  <LIN14/>
+                  <LIN15>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</LIN15>
+                  <LIN16/>
+                  <LIN17>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</LIN17>
+                  <LIN18/>
+                  <LIN19>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</LIN19>
+                  <LIN20/>
+                  <LIN21>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</LIN21>
+                  <LIN22/>
+                  <LIN23>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</LIN23>
+                  <LIN24/>
+                  <LIN25>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</LIN25>
+                  <LIN26/>
+                  <LIN27>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</LIN27>
+                  <LIN28/>
+                  <LIN29>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</LIN29>
+                  <LIN30/>
+                  <LIN31>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</LIN31>
+                </LIN>
+                <DTM type="Segment">
+                  <DTM01/>
+                  <DTM02>xxxxxxxx</DTM02>
+                  <DTM03>xxxxXXXX</DTM03>
+                  <DTM04/>
+                  <DTM05/>
+                  <DTM06>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</DTM06>
+                </DTM>
+                <QTY type="Segment">
+                  <QTY01/>
+                  <QTY02>xXXXXXXXXXXXXXX</QTY02>
+                  <QTY03 type="Composite">
+                    <QTY0301/>
+                    <QTY0302>xXXXXXXXXXXXXXX</QTY0302>
+                    <QTY0303>xXXXXXXXXX</QTY0303>
+                    <QTY0304/>
+                    <QTY0305>xXXXXXXXXXXXXXX</QTY0305>
+                    <QTY0306>xXXXXXXXXX</QTY0306>
+                    <QTY0307/>
+                    <QTY0308>xXXXXXXXXXXXXXX</QTY0308>
+                    <QTY0309>xXXXXXXXXX</QTY0309>
+                    <QTY0310/>
+                    <QTY0311>xXXXXXXXXXXXXXX</QTY0311>
+                    <QTY0312>xXXXXXXXXX</QTY0312>
+                    <QTY0313/>
+                    <QTY0314>xXXXXXXXXXXXXXX</QTY0314>
+                    <QTY0315>xXXXXXXXXX</QTY0315>
+                  </QTY03>
+                  <QTY04>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</QTY04>
+                </QTY>
+                <NX2 type="Segment">
+                  <NX201/>
+                  <NX202>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</NX202>
+                  <NX203>xxxxx</NX203>
+                </NX2>
+                <AMT type="Segment">
+                  <AMT01/>
+                  <AMT02>xXXXXXXXXXXXXXXXXX</AMT02>
+                  <AMT03/>
+                </AMT>
+                <PCT type="Segment">
+                  <PCT01/>
+                  <PCT02>xXXXXXXXXX</PCT02>
+                </PCT>
+                <PDL type="Segment">
+                  <PDL01/>
+                  <PDL02/>
+                  <PDL03>xXXXXXXXXXXXXXXXXX</PDL03>
+                  <PDL04>xXXXXXXXXX</PDL04>
+                  <PDL05/>
+                  <PDL06/>
+                  <PDL07/>
+                  <PDL08>xxxXXXXXXXXX</PDL08>
+                  <PDL09/>
+                  <PDL10>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</PDL10>
+                  <PDL11/>
+                  <PDL12>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</PDL12>
+                </PDL>
+                <PWK type="Segment">
+                  <PWK01/>
+                  <PWK02/>
+                  <PWK03>xX</PWK03>
+                  <PWK04/>
+                  <PWK05/>
+                  <PWK06>xxXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</PWK06>
+                  <PWK07>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</PWK07>
+                  <PWK08 type="Composite">
+                    <PWK0801/>
+                    <PWK0802/>
+                    <PWK0803/>
+                    <PWK0804/>
+                    <PWK0805/>
+                  </PWK08>
+                  <PWK09/>
+                </PWK>
+                <CUR type="Segment">
+                  <CUR01/>
+                  <CUR02>xxx</CUR02>
+                  <CUR03>xxxxXXXXXX</CUR03>
+                  <CUR04/>
+                  <CUR05>xxx</CUR05>
+                  <CUR06/>
+                  <CUR07/>
+                  <CUR08>xxxxxxxx</CUR08>
+                  <CUR09>xxxxXXXX</CUR09>
+                  <CUR10/>
+                  <CUR11>xxxxxxxx</CUR11>
+                  <CUR12>xxxxXXXX</CUR12>
+                  <CUR13/>
+                  <CUR14>xxxxxxxx</CUR14>
+                  <CUR15>xxxxXXXX</CUR15>
+                  <CUR16/>
+                  <CUR17>xxxxxxxx</CUR17>
+                  <CUR18>xxxxXXXX</CUR18>
+                  <CUR19/>
+                  <CUR20>xxxxxxxx</CUR20>
+                  <CUR21>xxxxXXXX</CUR21>
+                </CUR>
+                <CDS type="Segment">
+                  <CDS01/>
+                  <CDS02/>
+                  <CDS03/>
+                  <CDS04>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</CDS04>
+                  <CDS05>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</CDS05>
+                  <CDS06/>
+                  <CDS07>xxXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</CDS07>
+                  <CDS08/>
+                  <CDS09>xxXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</CDS09>
+                  <CDS10/>
+                  <CDS11>xxXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</CDS11>
+                </CDS>
+                <MTX type="Segment">
+                  <MTX01/>
+                  <MTX02>xXXXXXXXXXXXXXXXX....(4095)</MTX02>
+                  <MTX03>xXXXXXXXXXXXXXXXX....(4095)</MTX03>
+                  <MTX04/>
+                </MTX>
+                <REFLoop2 type="Loop">
+                  <REF type="Segment">
+                    <REF01/>
+                    <REF02>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</REF02>
+                    <REF03>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</REF03>
+                    <REF04 type="Composite">
+                      <REF0401/>
+                      <REF0402>XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</REF0402>
+                      <REF0403/>
+                      <REF0404>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</REF0404>
+                      <REF0405/>
+                      <REF0406>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</REF0406>
+                    </REF04>
+                  </REF>
+                  <AMT type="Segment">
+                    <AMT01/>
+                    <AMT02>xXXXXXXXXXXXXXXXXX</AMT02>
+                    <AMT03/>
+                  </AMT>
+                  <DTM type="Segment">
+                    <DTM01/>
+                    <DTM02>xxxxxxxx</DTM02>
+                    <DTM03>xxxxXXXX</DTM03>
+                    <DTM04/>
+                    <DTM05/>
+                    <DTM06>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</DTM06>
+                  </DTM>
+                  <CUR type="Segment">
+                    <CUR01/>
+                    <CUR02>xxx</CUR02>
+                    <CUR03>xxxxXXXXXX</CUR03>
+                    <CUR04/>
+                    <CUR05>xxx</CUR05>
+                    <CUR06/>
+                    <CUR07/>
+                    <CUR08>xxxxxxxx</CUR08>
+                    <CUR09>xxxxXXXX</CUR09>
+                    <CUR10/>
+                    <CUR11>xxxxxxxx</CUR11>
+                    <CUR12>xxxxXXXX</CUR12>
+                    <CUR13/>
+                    <CUR14>xxxxxxxx</CUR14>
+                    <CUR15>xxxxXXXX</CUR15>
+                    <CUR16/>
+                    <CUR17>xxxxxxxx</CUR17>
+                    <CUR18>xxxxXXXX</CUR18>
+                    <CUR19/>
+                    <CUR20>xxxxxxxx</CUR20>
+                    <CUR21>xxxxXXXX</CUR21>
+                  </CUR>
+                </REFLoop2>
+              </LQLoop1>
+            </LMLoop3>
+          </NM1Loop2>
+          <EFILoop1 type="Loop">
+            <EFI type="Segment">
+              <EFI01/>
+              <EFI02>xXXXXXXXXXXXXXXXX....(263)</EFI02>
+              <EFI03/>
+              <EFI04>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</EFI04>
+              <EFI05>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</EFI05>
+              <EFI06>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</EFI06>
+              <EFI07>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</EFI07>
+              <EFI08>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</EFI08>
+              <EFI09>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</EFI09>
+              <EFI10>xx</EFI10>
+              <EFI11>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</EFI11>
+              <EFI12>xXXX</EFI12>
+              <EFI13>xXXXXXXXXXXXXXX</EFI13>
+              <EFI14>xXXXX</EFI14>
+              <EFI15>xXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</EFI15>
+              <EFI16/>
+            </EFI>
+            <BIN type="Segment">
+              <BIN01>xXXXXXXXXXXXXXX</BIN01>
+              <BIN02>xXXXXXXXXXXXXXXXX....(999999)</BIN02>
+            </BIN>
+          </EFILoop1>
+        </HLLoop1>
+      </TX-00401-105>
+    </TransactionSet>
+  </FunctionalGroup>
+</Interchange>

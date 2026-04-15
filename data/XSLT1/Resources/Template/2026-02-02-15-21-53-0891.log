@@ -1,0 +1,135 @@
+[2026-02-02T15:21:53.089+08:00][Info] Arc Version: 25.3.9449.0
+[2026-02-02T15:21:53.089+08:00][Info] System Version: Microsoft Windows Server 2016 Standard
+[2026-02-02T15:21:53.089+08:00][Info] VM Version: 4.0.30319.42000
+[2026-02-02T15:21:53.089+08:00][Info] Instance Id: CAP-CZ-EDI.S96HRV0V.25332.1907337262, Workspace Id: Default, Connector Id: CAT_SFTP, Connector Type: SFTP.
+[2026-02-02T15:21:53.089+08:00][Info] Uploading file CAT_856_C4845X0_C4845X0OSF260203_20260202111713_000000700.x12 ...
+[2026-02-02T15:21:59.421+08:00][Info] Remote host connection complete.
+[2026-02-02T15:21:59.421+08:00][Info] Connection Status: 0 - OK
+[2026-02-02T15:21:59.421+08:00][Info] Connected: 0 - OK
+[2026-02-02T15:21:59.421+08:00][Info] [Info] Sending local version: "SSH-2.0-IPWorks SSH Client 2024".
+[2026-02-02T15:21:59.421+08:00][Info] SSH Status: Sending local version: "SSH-2.0-IPWorks SSH Client 2024".
+[2026-02-02T15:21:59.879+08:00][Info] [Info] Read remote version string: "SSH-2.0-Maverick_SSHD".
+[2026-02-02T15:21:59.879+08:00][Info] SSH Status: Read remote version string: "SSH-2.0-Maverick_SSHD".
+[2026-02-02T15:21:59.879+08:00][Info] [Info] Beginning key exchange.
+[2026-02-02T15:21:59.879+08:00][Info] SSH Status: Beginning key exchange.
+[2026-02-02T15:21:59.879+08:00][Info] [Info] Preparing algorithm negotiation.
+[2026-02-02T15:21:59.879+08:00][Info] SSH Status: Preparing algorithm negotiation.
+[2026-02-02T15:21:59.879+08:00][Info] [Info] Sending local enabled algorithm list.
+[2026-02-02T15:21:59.879+08:00][Info] SSH Status: Sending local enabled algorithm list.
+[2026-02-02T15:21:59.879+08:00][Info] [Info] Reading remote enabled algorithm list.
+[2026-02-02T15:21:59.879+08:00][Info] SSH Status: Reading remote enabled algorithm list.
+[2026-02-02T15:21:59.879+08:00][Info] [Info] Selected key exchange algorithm: "diffie-hellman-group-exchange-sha256".
+[2026-02-02T15:21:59.879+08:00][Info] SSH Status: Selected key exchange algorithm: "diffie-hellman-group-exchange-sha256".
+[2026-02-02T15:21:59.879+08:00][Info] [Info] Selected server host key algorithm: "ssh-dss".
+[2026-02-02T15:21:59.879+08:00][Info] SSH Status: Selected server host key algorithm: "ssh-dss".
+[2026-02-02T15:21:59.879+08:00][Info] [Info] Selected client encryption algorithm: "aes256-ctr".
+[2026-02-02T15:21:59.879+08:00][Info] SSH Status: Selected client encryption algorithm: "aes256-ctr".
+[2026-02-02T15:21:59.879+08:00][Info] [Info] Selected server encryption algorithm: "aes256-ctr".
+[2026-02-02T15:21:59.879+08:00][Info] SSH Status: Selected server encryption algorithm: "aes256-ctr".
+[2026-02-02T15:21:59.879+08:00][Info] [Info] Selected client MAC algorithm: "hmac-sha2-256".
+[2026-02-02T15:21:59.879+08:00][Info] SSH Status: Selected client MAC algorithm: "hmac-sha2-256".
+[2026-02-02T15:21:59.879+08:00][Info] [Info] Selected server MAC algorithm: "hmac-sha2-256".
+[2026-02-02T15:21:59.879+08:00][Info] SSH Status: Selected server MAC algorithm: "hmac-sha2-256".
+[2026-02-02T15:21:59.879+08:00][Info] [Info] Selected client compression algorithm: "none".
+[2026-02-02T15:21:59.879+08:00][Info] SSH Status: Selected client compression algorithm: "none".
+[2026-02-02T15:21:59.879+08:00][Info] [Info] Selected server compression algorithm: "none".
+[2026-02-02T15:21:59.879+08:00][Info] SSH Status: Selected server compression algorithm: "none".
+[2026-02-02T15:21:59.879+08:00][Info] [Info] Remote host supports strict kex.
+[2026-02-02T15:21:59.879+08:00][Info] SSH Status: Remote host supports strict kex.
+[2026-02-02T15:21:59.879+08:00][Info] [Info] Algorithm negotiation complete.
+[2026-02-02T15:21:59.879+08:00][Info] SSH Status: Algorithm negotiation complete.
+[2026-02-02T15:21:59.879+08:00][Info] [Info] Sending Diffie-Hellman Group key exchange initialization request.
+[2026-02-02T15:21:59.879+08:00][Info] SSH Status: Sending Diffie-Hellman Group key exchange initialization request.
+[2026-02-02T15:22:21.418+08:00][Info] [Info] Sending Diffie-Hellman group exchange init message. Server selected safe prime with order of 2048 bits.
+[2026-02-02T15:22:21.418+08:00][Info] SSH Status: Sending Diffie-Hellman group exchange init message. Server selected safe prime with order of 2048 bits.
+[2026-02-02T15:22:43.129+08:00][Info] Error: 1024 - Received unexpected message SSH_MSG_IGNORE.
+[2026-02-02T15:22:43.129+08:00][Info] Remote host disconnected.
+[2026-02-02T15:22:43.129+08:00][Info] Connection Status: 0 - OK
+[2026-02-02T15:22:43.129+08:00][Info] Disconnected: 0 - OK
+[2026-02-02T15:22:43.129+08:00][Error] Unable to open the connection: Received unexpected message SSH_MSG_IGNORE.
+[2026-02-02T15:22:43.129+08:00][Error] Unable to open the connection: Received unexpected message SSH_MSG_IGNORE.
+Stack Trace: 
+   at Arc253n.jtt.r(FtpService , jtC )
+   at Arc253n.jtt.a(FtpService , Object )
+   at Arc253n.joA.fZu()
+   at Arc253n.joQ.V(Message )
+Inner Exception: Received unexpected message SSH_MSG_IGNORE.
+Inner Stack Trace: 
+   at Arc253n.QLC.fE(String , Int32 )
+   at Arc253n.jtt.r(FtpService , jtC )
+Inner Exception: Received unexpected message SSH_MSG_IGNORE.
+Inner Stack Trace: 
+   at Arc253n.LiQ.uI(Boolean )
+   at Arc253n.LiQ.up(String , Int32 )
+   at Arc253n.QLC.fE(String , Int32 )
+Inner Exception: Received unexpected message SSH_MSG_IGNORE.
+Inner Stack Trace: 
+   at Arc253n.LiE.Vj(Int32 )
+   at Arc253n.LiE.XMD()
+   at Arc253n.LiQ.uI(Boolean )
+Inner Exception: Received unexpected message SSH_MSG_IGNORE.
+Inner Stack Trace: 
+   at Arc253n.LB.dV()
+   at Arc253n.Lt.fs(Int32 )
+   at Arc253n.LiQ.fs(Int32 )
+[2026-02-02T15:22:43.129+08:00][Error] Unable to send file [CAT_856_C4845X0_C4845X0OSF260203_20260202111713_000000700.x12]. Unable to open the connection: Received unexpected message SSH_MSG_IGNORE.: Unable to open the connection: Received unexpected message SSH_MSG_IGNORE.
+Stack Trace: 
+   at Arc253n.joQ.V(Message )
+Inner Exception: [OpenConnection] Unable to open the connection: Received unexpected message SSH_MSG_IGNORE.
+Inner Stack Trace: 
+   at Arc253n.jtt.r(FtpService , jtC )
+   at Arc253n.jtt.a(FtpService , Object )
+   at Arc253n.joA.fZu()
+   at Arc253n.joQ.V(Message )
+Inner Exception: Received unexpected message SSH_MSG_IGNORE.
+Inner Stack Trace: 
+   at Arc253n.QLC.fE(String , Int32 )
+   at Arc253n.jtt.r(FtpService , jtC )
+Inner Exception: Received unexpected message SSH_MSG_IGNORE.
+Inner Stack Trace: 
+   at Arc253n.LiQ.uI(Boolean )
+   at Arc253n.LiQ.up(String , Int32 )
+   at Arc253n.QLC.fE(String , Int32 )
+Inner Exception: Received unexpected message SSH_MSG_IGNORE.
+Inner Stack Trace: 
+   at Arc253n.LiE.Vj(Int32 )
+   at Arc253n.LiE.XMD()
+   at Arc253n.LiQ.uI(Boolean )
+Inner Exception: Received unexpected message SSH_MSG_IGNORE.
+Inner Stack Trace: 
+   at Arc253n.LB.dV()
+   at Arc253n.Lt.fs(Int32 )
+   at Arc253n.LiQ.fs(Int32 )
+[2026-02-02T15:22:43.129+08:00][Error] Unable to send file [CAT_856_C4845X0_C4845X0OSF260203_20260202111713_000000700.x12]. Unable to open the connection: Received unexpected message SSH_MSG_IGNORE.
+Stack Trace: 
+   at Arc253n.joQ.V(Message )
+   at arc.connectors.ftp.SftpConnector.OnSend()
+Inner Exception: [SendFile] Unable to open the connection: Received unexpected message SSH_MSG_IGNORE.
+Inner Stack Trace: 
+   at Arc253n.joQ.V(Message )
+Inner Exception: [OpenConnection] Unable to open the connection: Received unexpected message SSH_MSG_IGNORE.
+Inner Stack Trace: 
+   at Arc253n.jtt.r(FtpService , jtC )
+   at Arc253n.jtt.a(FtpService , Object )
+   at Arc253n.joA.fZu()
+   at Arc253n.joQ.V(Message )
+Inner Exception: Received unexpected message SSH_MSG_IGNORE.
+Inner Stack Trace: 
+   at Arc253n.QLC.fE(String , Int32 )
+   at Arc253n.jtt.r(FtpService , jtC )
+Inner Exception: Received unexpected message SSH_MSG_IGNORE.
+Inner Stack Trace: 
+   at Arc253n.LiQ.uI(Boolean )
+   at Arc253n.LiQ.up(String , Int32 )
+   at Arc253n.QLC.fE(String , Int32 )
+Inner Exception: Received unexpected message SSH_MSG_IGNORE.
+Inner Stack Trace: 
+   at Arc253n.LiE.Vj(Int32 )
+   at Arc253n.LiE.XMD()
+   at Arc253n.LiQ.uI(Boolean )
+Inner Exception: Received unexpected message SSH_MSG_IGNORE.
+Inner Stack Trace: 
+   at Arc253n.LB.dV()
+   at Arc253n.Lt.fs(Int32 )
+   at Arc253n.LiQ.fs(Int32 )
+[2026-02-02T15:22:43.131+08:00][Info] Message CAT_856_OUT-20260202-111712909-ic7o is finalized. Name: CAT_856_C4845X0_C4845X0OSF260203_20260202111713_000000700.x12, Type: Input, Status: Error, Message: Unable to send file [CAT_856_C4845X0_C4845X0OSF260203_20260202111713_000000700.x12]. Unable to open the connection: Received unexpected message SSH_MSG_IGNORE., Processing Time: 50042ms.
